@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foodie | Restaurant Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+<!-- ========================= TOP STRIP ========================= -->
+<div class="top-strip"><span><i class="fa-solid fa-bolt"></i> Fresh food, fast delivery</span><span class="top-note">Delivering happiness, one meal at a time</span></div>
+
+<!-- ========================= SAME NAVIGATION BAR AS FOODIE HOME PAGE ========================= -->
+<header class="site-header">
+  <a class="brand" href="home.html" aria-label="Foodie home"><span class="brand-mark"><i class="fa-solid fa-utensils"></i></span><span>foodie<span class="brand-dot">.</span></span></a>
+  <div class="delivery-location"><i class="fa-solid fa-location-dot"></i><div><small>Delivering to</small><strong>Bengaluru, India <i class="fa-solid fa-chevron-down"></i></strong></div></div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="home.html">Home</a><a class="nav-active" href="menu.html">Menu</a><a href="home.html#offers">Offers</a><a href="login.html">Login</a><a href="signup.html">Sign up</a>
+  </nav>
+  <div class="header-actions"><a class="icon-link cart-link" href="cart.html" aria-label="Shopping cart"><i class="fa-solid fa-bag-shopping"></i><span>Cart</span><b id="cart-count">0</b></a><a class="profile-link" href="profile.html"><i class="fa-regular fa-user"></i><span>Profile</span></a></div>
+</header>
+
+<main>
+<!-- ========================= RESTAURANT DETAILS: EDIT FOR EACH RESTAURANT ========================= -->
+<section class="restaurant-banner">
+  <div class="breadcrumb"><a href="home.html">Home</a> / Restaurants / Pizza Paradise / Menu</div>
+  <div class="restaurant-summary">
+    <img class="restaurant-logo" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&q=85" alt="Pizza Paradise restaurant">
+    <div class="restaurant-info"><h1>Pizza Paradise</h1><p>Italian, Pizza, Fast Food</p><div class="restaurant-facts"><span><i class="fa-solid fa-location-dot"></i> Indiranagar, Bengaluru</span><span><i class="fa-regular fa-clock"></i> 25–30 mins</span><span><i class="fa-solid fa-indian-rupee-sign"></i> ₹300 for two</span></div></div>
+    <div class="rating-box"><strong>4.5 <i class="fa-solid fa-star"></i></strong><span>1.2K+<br>ratings</span></div>
+  </div>
+</section>
+<!-- ========================= RESTAURANT OFFER ========================= -->
+<div class="offer-strip"><i class="fa-solid fa-tag"></i><div><strong>FLAT 30% OFF</strong> on orders above ₹299. Use code <strong>FOODIE30</strong></div></div>
+
+<section class="menu-section">
+  <!-- ========================= MENU TITLE AND SEARCH ========================= -->
+  <div class="menu-heading"><div><span class="section-kicker">MADE FRESH, JUST FOR YOU</span><h2>Explore our <em>menu</em></h2><p>Choose your favourites and add them to your order.</p></div><label class="menu-search"><i class="fa-solid fa-magnifying-glass"></i><input type="search" id="menu-search" placeholder="Search dishes..." aria-label="Search menu items"></label></div>
+
+  <!-- ========================= ALL MENU ITEMS IN ONE COMBINED GRID ========================= -->
+  <!-- Every dish is displayed together. Copy one complete MENU CARD block to add another dish. -->
+  <div class="menu-list" id="menu-list">
+    <!-- MENU CARD 01: MARGHERITA PIZZA. Copy this complete article block to add another pizza. -->
+    <article class="menu-card" data-category="pizza" data-name="margherita pizza" data-availability="available"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500&q=85" alt="Margherita pizza"><span class="food-type" title="Vegetarian"></span></div><div class="menu-card-content"><h4>Margherita Pizza</h4><span class="availability-status available"><i class="fa-solid fa-circle-check"></i> Available</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.6 (320)</div><p class="item-description">Classic pizza topped with mozzarella cheese, fresh basil and our signature tomato sauce.</p><div class="item-bottom"><span class="item-price">₹249</span><div class="quantity-control"><button class="minus" type="button" aria-label="Decrease quantity">−</button><span class="quantity">0</span><button class="plus" type="button" aria-label="Increase quantity">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+    <!-- MENU CARD 02: FARMHOUSE PIZZA. Copy this complete article block and update its content. -->
+    <article class="menu-card" data-category="pizza" data-name="farmhouse pizza" data-availability="available"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=85" alt="Farmhouse pizza"><span class="food-type" title="Vegetarian"></span></div><div class="menu-card-content"><h4>Farmhouse Pizza</h4><span class="availability-status available"><i class="fa-solid fa-circle-check"></i> Available</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.5 (245)</div><p class="item-description">Fresh capsicum, onion, mushrooms, tomatoes and mozzarella on a golden crust.</p><div class="item-bottom"><span class="item-price">₹329</span><div class="quantity-control"><button class="minus" type="button" aria-label="Decrease quantity">−</button><span class="quantity">0</span><button class="plus" type="button" aria-label="Increase quantity">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+    <!-- MENU CARD 03: PEPPERONI PIZZA. Copy this complete article block and update its content. -->
+    <article class="menu-card" data-category="pizza" data-name="pepperoni pizza" data-availability="unavailable"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=500&q=85" alt="Pepperoni pizza"><span class="food-type nonveg" title="Non-vegetarian"></span></div><div class="menu-card-content"><h4>Pepperoni Pizza</h4><span class="availability-status unavailable"><i class="fa-solid fa-circle-xmark"></i> Currently unavailable</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.7 (410)</div><p class="item-description">Spicy pepperoni slices, mozzarella cheese and a rich Italian tomato base.</p><div class="item-bottom"><span class="item-price">₹399</span><div class="quantity-control"><button class="minus" type="button" aria-label="Decrease quantity">−</button><span class="quantity">0</span><button class="plus" type="button" aria-label="Increase quantity">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+    <!-- MENU CARD 04: PANEER TIKKA PIZZA. Copy this complete article block and update its content. -->
+    <article class="menu-card" data-category="pizza" data-name="paneer tikka pizza" data-availability="available"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=500&q=85" alt="Paneer tikka pizza"><span class="food-type" title="Vegetarian"></span></div><div class="menu-card-content"><h4>Paneer Tikka Pizza</h4><span class="availability-status available"><i class="fa-solid fa-circle-check"></i> Available</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.4 (186)</div><p class="item-description">Indian-style pizza with marinated paneer tikka, onions, peppers and cheese.</p><div class="item-bottom"><span class="item-price">₹349</span><div class="quantity-control"><button class="minus" type="button" aria-label="Decrease quantity">−</button><span class="quantity">0</span><button class="plus" type="button" aria-label="Increase quantity">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+    <!-- MENU CARD 05: CHEESY GARLIC BREAD. Copy this complete article block to add another side. -->
+    <article class="menu-card" data-category="sides" data-name="cheesy garlic bread" data-availability="unavailable"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=500&q=85" alt="Cheesy garlic bread"><span class="food-type"></span></div><div class="menu-card-content"><h4>Cheesy Garlic Bread</h4><span class="availability-status unavailable"><i class="fa-solid fa-circle-xmark"></i> Currently unavailable</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.5 (210)</div><p class="item-description">Toasted garlic bread topped with melted cheese, herbs and seasoning.</p><div class="item-bottom"><span class="item-price">₹149</span><div class="quantity-control"><button class="minus" type="button">−</button><span class="quantity">0</span><button class="plus" type="button">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+    <!-- MENU CARD 06: FRENCH FRIES. Copy this complete article block to add another side. -->
+    <article class="menu-card" data-category="sides" data-name="classic french fries" data-availability="available"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500&q=85" alt="French fries"><span class="food-type"></span></div><div class="menu-card-content"><h4>Classic French Fries</h4><span class="availability-status available"><i class="fa-solid fa-circle-check"></i> Available</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.3 (175)</div><p class="item-description">Golden, crispy potato fries lightly seasoned and served hot.</p><div class="item-bottom"><span class="item-price">₹99</span><div class="quantity-control"><button class="minus" type="button">−</button><span class="quantity">0</span><button class="plus" type="button">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+    <!-- MENU CARD 07: WHITE SAUCE PASTA. Copy this complete article block to add another pasta. -->
+    <article class="menu-card" data-category="pasta" data-name="white sauce pasta" data-availability="available"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=500&q=85" alt="White sauce pasta"><span class="food-type"></span></div><div class="menu-card-content"><h4>Creamy White Sauce Pasta</h4><span class="availability-status available"><i class="fa-solid fa-circle-check"></i> Available</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.5 (198)</div><p class="item-description">Penne pasta tossed in creamy Alfredo sauce with herbs and parmesan.</p><div class="item-bottom"><span class="item-price">₹229</span><div class="quantity-control"><button class="minus" type="button">−</button><span class="quantity">0</span><button class="plus" type="button">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+    <!-- MENU CARD 08: ARRABBIATA PASTA. Copy this complete article block to add another pasta. -->
+    <article class="menu-card" data-category="pasta" data-name="arrabbiata pasta" data-availability="available"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500&q=85" alt="Arrabbiata pasta"><span class="food-type"></span></div><div class="menu-card-content"><h4>Arrabbiata Pasta</h4><span class="availability-status available"><i class="fa-solid fa-circle-check"></i> Available</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.4 (143)</div><p class="item-description">Pasta in a spicy tomato sauce with garlic, chilli flakes and fresh herbs.</p><div class="item-bottom"><span class="item-price">₹219</span><div class="quantity-control"><button class="minus" type="button">−</button><span class="quantity">0</span><button class="plus" type="button">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+    <!-- MENU CARD 09: CHOCOLATE BROWNIE. Copy this complete article block to add another dessert. -->
+    <article class="menu-card" data-category="dessert" data-name="chocolate brownie" data-availability="available"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&q=85" alt="Chocolate brownie"><span class="food-type"></span></div><div class="menu-card-content"><h4>Chocolate Brownie</h4><span class="availability-status available"><i class="fa-solid fa-circle-check"></i> Available</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.8 (260)</div><p class="item-description">Rich, fudgy chocolate brownie with a soft centre and crisp top.</p><div class="item-bottom"><span class="item-price">₹129</span><div class="quantity-control"><button class="minus" type="button">−</button><span class="quantity">0</span><button class="plus" type="button">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+    <!-- MENU CARD 10: CHOCOLATE ICE CREAM. Copy this complete article block to add another dessert. -->
+    <article class="menu-card" data-category="dessert" data-name="chocolate ice cream" data-availability="unavailable"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&q=85" alt="Chocolate ice cream"><span class="food-type"></span></div><div class="menu-card-content"><h4>Chocolate Ice Cream</h4><span class="availability-status unavailable"><i class="fa-solid fa-circle-xmark"></i> Currently unavailable</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.6 (190)</div><p class="item-description">Smooth and creamy chocolate ice cream for a sweet finish.</p><div class="item-bottom"><span class="item-price">₹99</span><div class="quantity-control"><button class="minus" type="button">−</button><span class="quantity">0</span><button class="plus" type="button">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+    <!-- MENU CARD 11: FRESH LIME SODA. Copy this complete article block to add another drink. -->
+    <article class="menu-card" data-category="beverages" data-name="fresh lime soda" data-availability="available"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1513558161293-cafd765edfd4?w=500&q=85" alt="Fresh lime soda"><span class="food-type"></span></div><div class="menu-card-content"><h4>Fresh Lime Soda</h4><span class="availability-status available"><i class="fa-solid fa-circle-check"></i> Available</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.3 (120)</div><p class="item-description">A chilled, refreshing lime drink with your choice of sweet or salted.</p><div class="item-bottom"><span class="item-price">₹79</span><div class="quantity-control"><button class="minus" type="button">−</button><span class="quantity">0</span><button class="plus" type="button">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+    <!-- MENU CARD 12: CLASSIC COLD COFFEE. Copy this complete article block to add another drink. -->
+    <article class="menu-card" data-category="beverages" data-name="cold coffee" data-availability="available"><div class="menu-card-image"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&q=85" alt="Cold coffee"><span class="food-type"></span></div><div class="menu-card-content"><h4>Classic Cold Coffee</h4><span class="availability-status available"><i class="fa-solid fa-circle-check"></i> Available</span><div class="item-rating"><i class="fa-solid fa-star"></i> 4.5 (165)</div><p class="item-description">Chilled coffee blended with milk and a touch of sweetness.</p><div class="item-bottom"><span class="item-price">₹119</span><div class="quantity-control"><button class="minus" type="button">−</button><span class="quantity">0</span><button class="plus" type="button">+</button></div><button class="add-button" type="button">ADD</button></div></div></article>
+  </div>
+  <p class="menu-empty" id="menu-empty">No menu items found. Try another search.</p>
+</section>
+</main>
+
+<!-- ========================= FOODIE FOOTER ========================= -->
+<footer class="site-footer"><div class="footer-main">
+  <div class="footer-about"><a class="footer-brand" href="home.html"><span class="brand-mark"><i class="fa-solid fa-utensils"></i></span><span>foodie<span class="brand-dot">.</span></span></a><p>Good food, good mood. Bringing your favourite flavours closer to home.</p></div>
+  <div class="footer-column"><h4>Explore</h4><a href="home.html">Home</a><a href="home.html#restaurants">Restaurants</a><a href="home.html#offers">Offers</a></div>
+  <div class="footer-column"><h4>Account</h4><a href="login.html">Login</a><a href="signup.html">Create account</a><a href="cart.html">My cart</a></div>
+  <div class="footer-column"><h4>Help & support</h4><a href="#">Contact us</a><a href="#">FAQs</a><a href="#">Privacy policy</a></div>
+</div><div class="footer-bottom"><span>© 2026 Foodie. All rights reserved.</span><span>Made with <i class="fa-solid fa-heart"></i> for food lovers.</span></div></footer>
+
+<!-- ========================= BASIC INTERACTIONS: FILTER, SEARCH, QUANTITY, ADD BUTTON ========================= -->
+<script>
+const cards = [...document.querySelectorAll(".menu-card")];
+const search = document.getElementById("menu-search");
+const empty = document.getElementById("menu-empty");
+let cartCount = 0;
+
+// Search all menu items in the single combined menu grid.
+function filterMenu() {
+  const term = search.value.trim().toLowerCase();
+  let shown = 0;
+
+  cards.forEach(card => {
+    const matches = card.dataset.name.includes(term) || card.innerText.toLowerCase().includes(term);
+    card.style.display = matches ? "flex" : "none";
+    if (matches) shown++;
+  });
+
+  empty.style.display = shown ? "none" : "block";
+}
+
+search.addEventListener("input", filterMenu);
+
+// Quantity and ADD controls; unavailable items remain disabled.
+cards.forEach(card => {
+  let quantity = 0;
+  const display = card.querySelector(".quantity");
+  const plus = card.querySelector(".plus");
+  const minus = card.querySelector(".minus");
+  const addButton = card.querySelector(".add-button");
+  const isAvailable = card.dataset.availability !== "unavailable";
+
+  if (!isAvailable) {
+    card.classList.add("is-unavailable");
+    plus.disabled = true;
+    minus.disabled = true;
+    addButton.disabled = true;
+    addButton.textContent = "UNAVAILABLE";
+    return;
+  }
+
+  plus.addEventListener("click", () => {
+    quantity++;
+    display.textContent = quantity;
+  });
+
+  minus.addEventListener("click", () => {
+    if (quantity > 0) quantity--;
+    display.textContent = quantity;
+  });
+
+  addButton.addEventListener("click", event => {
+    if (quantity === 0) {
+      quantity = 1;
+      display.textContent = quantity;
+    }
+    cartCount += quantity;
+    document.getElementById("cart-count").textContent = cartCount;
+    event.currentTarget.textContent = "ADDED";
+    setTimeout(() => event.currentTarget.textContent = "ADD", 900);
+  });
+});
+</script>
+</body>
+</html>

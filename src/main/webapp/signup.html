@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Foodie | Sign Up</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Existing common stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Signup page stylesheet -->
+    <link rel="stylesheet" href="css/signup.css">
+</head>
+
+<body>
+
+    <!-- Top Strip -->
+    <div class="top-strip">
+        <div class="top-strip-content">
+            <span><i class="fa-solid fa-bolt"></i> Fresh food, fast delivery</span>
+            <span>Delivering happiness, one meal at a time</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-mark">
+                    <i class="fa-solid fa-utensils"></i>
+                </span>
+                <span>foodie<span class="brand-dot">.</span></span>
+            </a>
+
+            <div class="delivery-location">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <small>Delivering to</small>
+                    <strong>Bengaluru, India</strong>
+                </div>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="restaurants.html">Restaurants</a>
+                <a href="offers.html">Offers</a>
+                <a href="login.html">Login</a>
+                <a href="signup.html" class="active">Sign up</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="cart.html">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    Cart
+                    <span class="cart-count">0</span>
+                </a>
+
+                <a href="profile.html">
+                    <i class="fa-regular fa-user"></i>
+                    Profile
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Signup Section -->
+    <main class="signup-page">
+
+        <section class="signup-section">
+
+            <div class="signup-container">
+
+                <!-- Left Side -->
+                <div class="signup-left">
+
+                    <span class="signup-kicker">
+                        WELCOME TO FOODIE
+                    </span>
+
+                    <h1>
+                        Join the Foodie <em>Family!</em>
+                    </h1>
+
+                    <p class="signup-intro">
+                        Create your account and discover delicious food
+                        from your favourite restaurants. Your next
+                        favourite meal is just a click away!
+                    </p>
+
+                    <div class="signup-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1000&auto=format&fit=crop&q=85"
+                            alt="Healthy and delicious food"
+                        >
+                    </div>
+
+                    <h3>Good Food. Good Mood.</h3>
+
+                    <div class="signup-benefits">
+
+                        <span>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Fresh Food
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-truck-fast"></i>
+                            Quick Delivery
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-heart"></i>
+                            Made with Love
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- Right Side -->
+                <div class="signup-right">
+
+                    <span class="section-kicker">
+                        GET STARTED TODAY
+                    </span>
+
+                    <h2>Create Account</h2>
+
+                    <p class="form-description">
+                        Fill in your details to get started.
+                    </p>
+
+
+					<form action="register" method="post">
+
+						<!-- First Name -->
+						<div class="signup-form-group">
+							<label for="firstname">Full Name</label>
+
+							<div class="signup-input">
+								<i class="fa-regular fa-user"></i> <input type="text"
+									id="name" name="name"
+									placeholder="Enter your first name" autocomplete="given-name"
+									required>
+							</div>
+						</div>
+
+						<!-- Email -->
+						<div class="signup-form-group">
+							<label for="email">Email Address</label>
+
+							<div class="signup-input">
+								<i class="fa-regular fa-envelope"></i> <input type="email"
+									id="email" name="email" placeholder="Enter your email"
+									autocomplete="email" required>
+							</div>
+						</div>
+
+						<!-- Password -->
+						<div class="signup-form-group">
+							<label for="password">Password</label>
+
+							<div class="signup-input">
+								<i class="fa-solid fa-lock"></i> <input type="password"
+									id="password" name="password" placeholder="Create a password"
+									minlength="6" autocomplete="new-password" required>
+							</div>
+						</div>
+
+						<!-- Phone Number -->
+						<div class="signup-form-group">
+							<label for="phone">Phone Number</label>
+
+							<div class="signup-input">
+								<i class="fa-solid fa-phone"></i> <input type="tel" id="phone"
+									name="phone" placeholder="Enter your 10-digit phone number"
+									pattern="[6-9][0-9]{9}" maxlength="10" inputmode="numeric"
+									autocomplete="tel" required>
+							</div>
+						</div>
+
+						<!-- Address -->
+						<div class="signup-form-group">
+							<label for="address">Address</label>
+
+							<div class="signup-input signup-address">
+								<i class="fa-solid fa-location-dot"></i>
+
+								<textarea id="address" name="address" rows="3"
+									placeholder="Enter your complete address"
+									autocomplete="street-address" required></textarea>
+							</div>
+						</div>
+
+						<!-- Role -->
+						<div class="signup-form-group">
+							<label for="role">Select Role</label>
+
+							<div class="signup-input">
+								<i class="fa-solid fa-users"></i> <select id="role" name="role"
+									required>
+									<option value="">Select your role</option>
+									<option value="customer">Customer</option>
+									<option value="delivery-agent">Delivery Agent</option>
+									<option value="admin">Admin</option>
+								</select>
+							</div>
+						</div>
+
+						<!-- Submit Button -->
+						<button type="submit" class="signup-btn">
+							Create Account <i class="fa-solid fa-arrow-right"></i>
+						</button>
+
+						<!-- Login Link -->
+						<p class="signup-login-link">
+							Already have an account? <a href="login.html">Login</a>
+						</p>
+
+					</form>
+
+				</div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-mark">
+                        <i class="fa-solid fa-utensils"></i>
+                    </span>
+                    <span>foodie<span class="brand-dot">.</span></span>
+                </a>
+
+                <p>
+                    Good food, good mood. Bringing your favourite
+                    flavours closer to home.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Explore</h4>
+                <a href="index.html">Home</a>
+                <a href="restaurants.html">Restaurants</a>
+                <a href="offers.html">Offers</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Account</h4>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Create Account</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Help & Support</h4>
+                <a href="#">Contact us</a>
+                <a href="#">FAQs</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
