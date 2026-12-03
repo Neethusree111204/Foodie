@@ -122,7 +122,6 @@ http://localhost:8080/namma_foods/
 ## 📚 Concepts Implemented
 
 - Object-Oriented Programming (OOP)
-- Model-View-Controller (MVC) architectural approach
 - Data Access Object (DAO) design pattern
 - JDBC database operations
 - Servlet request and response handling
